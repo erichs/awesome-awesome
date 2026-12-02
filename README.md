@@ -53,6 +53,7 @@ A curated list of awesome curated lists! Inspired by inspiration.
 * [Awesome-Elixir](https://github.com/h4cc/awesome-elixir)
 * [Awesome-Emacs](https://github.com/tacticiankerala/awesome-emacs), also [here](https://github.com/sefakilic/awesome-emacs)
 * [Awesome-Ember](https://github.com/nmec/awesome-ember)
+* [Awesome-Embodied-AI](https://github.com/fendouai/awesome-embodied-ai)
 * [Awesome-Erlang](https://github.com/drobakowski/awesome-erlang)
 * [Awesome-Flask](https://github.com/humiaozuzu/awesome-flask)
 * [Awesome-Fortran](https://github.com/rabbiabram/awesome-fortran)
